@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://forums.developer.nvidia.com</id>
   <title>NVIDIA Developer Forums (cupy)</title>
-  <updated>2026-10-02T15:28:04.012000+00:00</updated>
+  <updated>2026-12-20T13:00:22.474000+00:00</updated>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <entry>
     <id>https://forums.developer.nvidia.com/t/338498/2</id>
@@ -285,13 +285,6 @@
     <link href="https://forums.developer.nvidia.com/t/371190/8"/>
   </entry>
   <entry>
-    <id>https://forums.developer.nvidia.com/t/371382/8</id>
-    <title>UCX for GPU tensors chosing TCP over CUDA for transporting GPU tensors [8]</title>
-    <updated>2026-06-13T14:56:24.720000+00:00</updated>
-    <content>Utkarsh02t: ...with dict[str, Tensor] from holoscan.core import Application, Fragment, Operator, OperatorSpec from holoscan.conditions import CountCondition import cupy as cp class TensorGenOp(Operator): def __init__(self, fragment, *args, **kwargs): super().__init__(fragment, *args, **kwargs) def setup(self, spec: O...</content>
-    <link href="https://forums.developer.nvidia.com/t/371382/8"/>
-  </entry>
-  <entry>
     <id>https://forums.developer.nvidia.com/t/76861/1027</id>
     <title>Electronically Assisted Astronomy with a Jetson Nano [1027]</title>
     <updated>2026-07-17T11:34:46.146000+00:00</updated>
@@ -353,5 +346,12 @@
     <updated>2026-10-02T15:28:04.012000+00:00</updated>
     <content>Ralf Cortesdn: ...me back as NaN, and whether they do depends on the content of device memory that was never given to cuDSS. Minimal reproduction (attached, ~80 lines, CuPy + SciPy + nvmath.bindings.cudss): a batch of identical, well-conditioned tridiagonal systems (n = 100, diagonal 5, off-diagonals 1), CSR, general, fu...</content>
     <link href="https://forums.developer.nvidia.com/t/384903/1"/>
+  </entry>
+  <entry>
+    <id>https://forums.developer.nvidia.com/t/371382/9</id>
+    <title>UCX for GPU tensors chosing TCP over CUDA for transporting GPU tensors [9]</title>
+    <updated>2026-12-20T13:00:22.474000+00:00</updated>
+    <content>: Your latest post trace pinpoints the regression from your working single-tensor run: switching from one CuPy array to a 2-tensor dict ( TensorMap ) changed the UCX send path to a multi-element scatter-gather buffer ( from iov[2] cuda/GPU0 and into iov[2] cud...</content>
+    <link href="https://forums.developer.nvidia.com/t/371382/9"/>
   </entry>
 </feed>
