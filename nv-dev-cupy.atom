@@ -2,15 +2,8 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://forums.developer.nvidia.com</id>
   <title>NVIDIA Developer Forums (cupy)</title>
-  <updated>2026-12-20T13:00:22.474000+00:00</updated>
+  <updated>2026-12-25T00:02:54.292000+00:00</updated>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
-  <entry>
-    <id>https://forums.developer.nvidia.com/t/338498/2</id>
-    <title>How to clone a holoscan.core.tensor? [2]</title>
-    <updated>2025-07-14T16:08:02.827000+00:00</updated>
-    <content>aharouni: Hi Cho.peter Thanks for your interest in Holoscan SDK and reaching out. To you question you could do something as import cupy as cp # within operator's __init__ or start() method self.cached_frames = [] # from within compute (assuming a holoscan.core.Tensor or other tensor-l...</content>
-    <link href="https://forums.developer.nvidia.com/t/338498/2"/>
-  </entry>
   <entry>
     <id>https://forums.developer.nvidia.com/t/339524/1</id>
     <title>Conda list | grep -E &amp;ldquo;cudatoolkit|cuda-toolkit&amp;rdquo;, nvcc &amp;ndash;version, and nvidia-smi all give me different versions [1]</title>
@@ -353,5 +346,12 @@
     <updated>2026-12-20T13:00:22.474000+00:00</updated>
     <content>: Your latest post trace pinpoints the regression from your working single-tensor run: switching from one CuPy array to a 2-tensor dict ( TensorMap ) changed the UCX send path to a multi-element scatter-gather buffer ( from iov[2] cuda/GPU0 and into iov[2] cud...</content>
     <link href="https://forums.developer.nvidia.com/t/371382/9"/>
+  </entry>
+  <entry>
+    <id>https://forums.developer.nvidia.com/t/393113/7</id>
+    <title>Can I use cuMemFreeAsync on cuMemAlloc allocated memory [7]</title>
+    <updated>2026-12-25T00:02:54.292000+00:00</updated>
+    <content>: ...during stream capture, cuda.h:13307-13308 ). Ecosystem &amp;amp; CUPTI 12.9-13.5.1 MEMORY2 segfault (affects GH200 linux-sbsa too): NVIDIA CCCL, RAPIDS RMM, CuPy, and PyTorch never mix cuMemAlloc / cudaMalloc with cuMemFreeAsync / cudaFreeAsync . JuliaGPU/CUDA.jl did, hitting deferred-free OOMs without sync (...</content>
+    <link href="https://forums.developer.nvidia.com/t/393113/7"/>
   </entry>
 </feed>
