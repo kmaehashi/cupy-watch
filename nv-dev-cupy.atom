@@ -2,15 +2,8 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://forums.developer.nvidia.com</id>
   <title>NVIDIA Developer Forums (cupy)</title>
-  <updated>2026-12-25T00:02:54.292000+00:00</updated>
+  <updated>2026-12-28T07:38:57.854000+00:00</updated>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
-  <entry>
-    <id>https://forums.developer.nvidia.com/t/339524/1</id>
-    <title>Conda list | grep -E &amp;ldquo;cudatoolkit|cuda-toolkit&amp;rdquo;, nvcc &amp;ndash;version, and nvidia-smi all give me different versions [1]</title>
-    <updated>2025-07-19T07:17:17.601000+00:00</updated>
-    <content>Sofiastoica001: ...a-sanitizer-api 12.9.79 1 nvidia cuda-toolkit 12.4.1 0 nvidia cuda-tools 12.4.1 0 nvidia cuda-version 12.9 3 nvidia cuda-visual-tools 12.6.2 0 nvidia cupy-cuda12x 13.5.1 pypi_0 pypi nvidia-cuda-cupti-cu12 12.4.127 pypi_0 pypi nvidia-cuda-nvrtc-cu12 12.4.127 pypi_0 pypi nvidia-cuda-runtime-cu12 12.4.127...</content>
-    <link href="https://forums.developer.nvidia.com/t/339524/1"/>
-  </entry>
   <entry>
     <id>https://forums.developer.nvidia.com/t/335071/11</id>
     <title>Zero copy conversion between cupy and numpy array [11]</title>
@@ -353,5 +346,12 @@
     <updated>2026-12-25T00:02:54.292000+00:00</updated>
     <content>: ...during stream capture, cuda.h:13307-13308 ). Ecosystem &amp;amp; CUPTI 12.9-13.5.1 MEMORY2 segfault (affects GH200 linux-sbsa too): NVIDIA CCCL, RAPIDS RMM, CuPy, and PyTorch never mix cuMemAlloc / cudaMalloc with cuMemFreeAsync / cudaFreeAsync . JuliaGPU/CUDA.jl did, hitting deferred-free OOMs without sync (...</content>
     <link href="https://forums.developer.nvidia.com/t/393113/7"/>
+  </entry>
+  <entry>
+    <id>https://forums.developer.nvidia.com/t/394000/2</id>
+    <title>ISAC sensing demo mapped to the Aerial ISAC SDK pipeline, feedback welcome [2]</title>
+    <updated>2026-12-28T07:38:57.854000+00:00</updated>
+    <content>Suyash Info: ...ift and a pedestrian whose paths converge, classify human vs vehicle vs clutter, and raise a proximity alert. I ran it on an NVIDIA RTX A4000 through CuPy on NVIDIA Brev. Safety alert fired at t = 3.6 s with estimated separation 22.0 m and time to collision 1.75 s, classification accuracy 95.6 percent....</content>
+    <link href="https://forums.developer.nvidia.com/t/394000/2"/>
   </entry>
 </feed>
